@@ -1,5 +1,3 @@
-# Welcome to the Lolasoft Business Canvas home page !
-
 ## 1. Introduction
 
 Initially, there was a need: in my work, a project had to size and position visual elements inside a canvas.
