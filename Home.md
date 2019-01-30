@@ -8,6 +8,6 @@ So, I wrote a generic component able to do it without pain :-)
 As there is intellectual property issue and customer information into the library I talk about, I decide to rewrite it from scratch on my own time on my personal computer using Visual Studio Community 2017.
 
 ## 2. Summary
-4. [Requirements](https://github.com/Fr84LoLa/businesscanvas/wiki/Requirements)
-4. [Roadmap](https://github.com/Fr84LoLa/businesscanvas/wiki/Roadmap)
+a. [Requirements](https://github.com/Fr84LoLa/businesscanvas/wiki/Requirements)
+b. [Roadmap](https://github.com/Fr84LoLa/businesscanvas/wiki/Roadmap)
 
