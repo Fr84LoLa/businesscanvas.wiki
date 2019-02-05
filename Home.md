@@ -12,3 +12,4 @@ As there is intellectual property issue and customer information into the librar
 
 2. [Roadmap](https://github.com/Fr84LoLa/businesscanvas/wiki/Roadmap)
 
+3. [How to use (Basic)](https://github.com/Fr84LoLa/businesscanvas/wiki/3.-How-to-use-(Basic))
