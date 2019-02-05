@@ -1,4 +1,6 @@
-# Welcome to Lolasoft Business Canvas Home page !
+**Welcome to Lolasoft WPF Business Canvas Home page !**
+
+# WPF Lolasoft Business Canvas Home page !
 
 ## * Introduction
 
